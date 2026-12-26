@@ -1,484 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zutere Audiovisual | Produção Cinematográfica & Vídeos de Alto Impacto</title>
-  <meta name="description" content="Zutere Audiovisual - Produtora especializada em vídeos comerciais, videoclipes, eventos, imagens aéreas com drone e produções cinematográficas de alto nível.">
-  
-  <!-- Favicon / Vector Icon -->
-  <link rel="icon" type="image/svg+xml" href="assets/logo.png">
-
-  <!-- Google Fonts: Montserrat & Inter -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>Zutere — Fotografia & Produção Audiovisual em Arcoverde</title>
+  <meta name="description" content="Produtora audiovisual e fotografia em Arcoverde, Pernambuco. Filmes, campanhas, retratos, eventos e histórias com direção criativa. Vamos criar o seu próximo projeto.">
+  <meta property="og:title" content="Zutere — Imagens feitas para ficar.">
+  <meta property="og:description" content="Fotografia, filmes e conteúdo com identidade. Arcoverde, Pernambuco.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="css/styles.css">
-
-  <!-- Vercel Web Analytics & Speed Insights -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/landing.css">
+  <script defer src="js/main.js"></script>
   <script defer src="/_vercel/insights/script.js"></script>
   <script defer src="/_vercel/speed-insights/script.js"></script>
 </head>
-<body class="dark-theme">
-
-
-
-  <!-- Header / Navigation Bar -->
-  <header class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="brand-logo">
-        <img src="assets/logo.png" alt="Zutere Audiovisual Logo" class="logo-img">
-      </a>
-
-      <nav class="nav-menu" id="navMenu">
-        <a href="#hero" class="nav-link active">Início</a>
-        <a href="#portfolio" class="nav-link">Portfólio</a>
-        <a href="#processo" class="nav-link">Nosso Processo</a>
-        <a href="#sobre" class="nav-link">Sobre Nós</a>
-        <a href="#orcamento" class="nav-link">Contato</a>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
+  <header class="site-header" id="navbar">
+    <div class="shell header-inner">
+      <a class="logo" href="#hero" aria-label="Zutere, início"><img src="assets/logo.png" alt="Zutere" width="154" height="40"></a>
+      <nav id="navMenu" aria-label="Navegação principal">
+        <a href="#portfolio">Trabalhos</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#processo">Processo</a>
       </nav>
-
-      <div class="nav-actions">
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir Menu">
-          <i class="fa-solid fa-bars"></i>
-        </button>
-      </div>
+      <a class="header-cta" href="#orcamento">Vamos conversar <span aria-hidden="true">↗</span></a>
+      <button id="mobileToggle" type="button" class="menu-toggle" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
     </div>
   </header>
-
-  <!-- Main Content -->
-  <main>
-
-    <!-- HERO SECTION WITH MIXED MEDIA SLIDER (PHOTOS & VIDEOS) -->
-    <section id="hero" class="hero-slider-section">
-      <div class="slider-wrapper" id="heroSlider">
-
-        <!-- Slide 1: Video Slide -->
-        <div class="slide slide-video active" data-type="video">
-          <div class="slide-media">
-            <video class="hero-video-bg" autoplay loop muted playsinline poster="assets/images/hero_cinema_camera.png">
-              <source src="https://assets.mixkit.co/videos/preview/mixkit-camera-operator-filming-a-scene-in-a-studio-41481-large.mp4" type="video/mp4">
-              <img src="assets/images/hero_cinema_camera.png" alt="Set de Filmagem Zutere">
-            </video>
-            <div class="slide-overlay"></div>
-          </div>
-          <div class="slide-content container">
-            <h1 class="slide-title">Transformando Ideias em <span class="text-gradient">Narrativas Épicas</span></h1>
-            <p class="slide-description">Produtora audiovisual especialista em comerciais, filmes de alta definição, direção de fotografia e produções que encantam audiências.</p>
-          </div>
+  <main id="conteudo">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow hero-label"><span class="signal"></span> PRODUTORA AUDIOVISUAL & FOTOGRAFIA</div>
+          <h1 id="hero-title">Imagens feitas<br>para <em>ficar.</em></h1>
+          <p id="hero-description">Da primeira ideia ao último frame. Produzimos filmes, fotografias e conteúdo que carregam a identidade de quem está do outro lado da lente.</p>
+          <div class="hero-actions"><a class="button primary" href="#orcamento">Vamos criar juntos <span>↗</span></a><a class="button quiet" href="#portfolio"><span class="play-icon">▶</span> Conheça o trabalho</a></div>
+          <div class="hero-location"><span>ARCOVERDE, PE</span><span class="line"></span><span>01 / A ZUTERE</span></div>
         </div>
-
-        <!-- Slide 2: Photo Slide -->
-        <div class="slide slide-photo" data-type="photo">
-          <div class="slide-media">
-            <img src="assets/images/hero_concert_stage.png" alt="Cobertura de Evento e Shows" class="hero-img-bg">
-            <div class="slide-overlay"></div>
+        <div class="hero-visual">
+          <div class="frame" id="heroSlider">
+            <div class="hero-slide active"><img src="assets/images/hero_cinema_camera.png" alt="Referência visual de um set cinematográfico" fetchpriority="high"><div class="image-shade"></div></div>
+            <div class="frame-corners" aria-hidden="true"></div>
+            <div class="frame-top"><span><i></i> ZUTERE / VISUAL STUDIO</span><span>REC</span></div>
+            <div class="frame-caption"><span id="slideBadge">DIREÇÃO & PRODUÇÃO</span><span id="slideCredit">Imagem de referência</span></div>
           </div>
-          <div class="slide-content container">
-            <h1 class="slide-title">A Energia do Ao Vivo em <span class="text-gradient">Qualidade Broadcast</span></h1>
-            <p class="slide-description">Captação multi-câmera com estabilização avançada para festivais, shows e coberturas institucionais de grande porte.</p>
-          </div>
+          <div class="hero-controls"><div><span id="slideNumber">01</span><span class="muted"> / </span><span id="slideTotal">03</span></div><div class="slider-dots" id="heroSliderControls" aria-label="Escolher destaque"></div><button class="pause" id="heroPause" type="button" aria-label="Pausar destaques">Ⅱ</button></div>
         </div>
+      </div>
+      <div class="shell hero-bottom"><span>FOTOGRAFIA <b>·</b> FILMES <b>·</b> DIGITAL</span><a href="#servicos">ROLE PARA EXPLORAR <span>↓</span></a></div>
+    </section>
 
-        <!-- Slide 3: Video Slide -->
-        <div class="slide slide-video" data-type="video">
-          <div class="slide-media">
-            <video class="hero-video-bg" loop muted playsinline poster="assets/images/project_commercial_car.png">
-              <source src="https://assets.mixkit.co/videos/preview/mixkit-car-driving-fast-at-night-42861-large.mp4" type="video/mp4">
-              <img src="assets/images/project_commercial_car.png" alt="Comerciais Supercar">
-            </video>
-            <div class="slide-overlay"></div>
-          </div>
-          <div class="slide-content container">
-            <h1 class="slide-title">Estética <span class="text-gradient">Cinematográfica</span> que Vende</h1>
-            <p class="slide-description">Iluminação de estúdio meticulosa, rigs de câmera dinâmicos e color grading de nível Hollywood para sua marca.</p>
-          </div>
+    <section class="services shell" id="servicos">
+      <div class="section-intro reveal"><div class="kicker"><span>01</span> / O QUE A GENTE FAZ</div><h2>Cada história pede<br>um <em>olhar diferente.</em></h2><p>Do momento único à campanha de uma marca, unimos direção, técnica e sensibilidade para entregar algo que faça sentido para você.</p></div>
+      <div class="service-grid">
+        <article class="service-card reveal"><div class="service-image"><img src="assets/images/hero_cinema_camera.png" alt="" loading="lazy"><span>01 / FILMES</span></div><div class="service-body"><h3>Filmes & campanhas</h3><p>Vídeos comerciais, institucionais, documentários e conteúdo para marcas. Da concepção à finalização.</p><a href="#orcamento" data-interest="Filmes e campanhas">Quero produzir um filme <span>↗</span></a></div></article>
+        <article class="service-card photo-card reveal"><div class="service-image"><div class="photo-art" aria-hidden="true"><span></span><span></span><span></span><strong>LUZ.<br>OLHAR.<br>MEMÓRIA.</strong></div><span>02 / FOTOGRAFIA</span></div><div class="service-body"><h3>Fotografia & retratos</h3><p>Ensaios, retratos profissionais, estúdio, casamentos e celebrações. Imagens que preservam o que importa.</p><a href="#orcamento" data-interest="Fotografia e ensaios">Quero um ensaio <span>↗</span></a></div></article>
+        <article class="service-card reveal"><div class="service-image"><img src="assets/images/hero_concert_stage.png" alt="" loading="lazy"><span>03 / EVENTOS</span></div><div class="service-body"><h3>Eventos & cobertura</h3><p>Registros de momentos reais, eventos corporativos e culturais. Uma entrega feita para reviver e compartilhar.</p><a href="#orcamento" data-interest="Eventos e cobertura">Quero registrar um evento <span>↗</span></a></div></article>
+        <article class="service-card reveal"><div class="service-image"><img src="assets/images/reels_concert_cut.png" alt="" loading="lazy"><span>04 / DIGITAL</span></div><div class="service-body"><h3>Conteúdo & motion</h3><p>Peças para redes sociais, edição, motion design e imagens aéreas. Criatividade em cada formato.</p><a href="#orcamento" data-interest="Conteúdo e motion">Quero criar conteúdo <span>↗</span></a></div></article>
+      </div>
+      <p class="visual-note">Imagens ilustrativas das áreas de atuação.</p>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <div class="shell">
+        <div class="section-intro reveal"><div class="kicker"><span>02</span> / PORTFÓLIO</div><h2>O trabalho<br>fala por <em>si.</em></h2><p>Filmes, fotografias e histórias. Explore nossas produções e descubra a linguagem que combina com seu projeto.</p></div>
+        <div class="filter-bar" id="filters" hidden aria-label="Filtrar portfólio"></div>
+        <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+        <div class="portfolio-empty reveal" id="portfolioEmpty">
+          <div class="empty-image"><img src="assets/images/project_commercial_car.png" loading="lazy" alt=""><span>IMAGEM DE REFERÊNCIA</span></div>
+          <div class="empty-copy"><div class="kicker">A ZUTERE EM MOVIMENTO</div><h3>Veja nossas<br>produções recentes.</h3><p>Acompanhe filmes, bastidores e fotografias no Instagram da Zutere.</p><a class="button primary instagram-link" href="https://instagram.com/zutereprodutora" target="_blank" rel="noopener">Explorar Instagram <span>↗</span></a></div>
         </div>
-
-        <!-- Slide 4: Photo Slide -->
-        <div class="slide slide-photo" data-type="photo">
-          <div class="slide-media">
-            <img src="assets/images/project_drone_aerial.png" alt="Imagens Aéreas com Drone FPV" class="hero-img-bg">
-            <div class="slide-overlay"></div>
-          </div>
-          <div class="slide-content container">
-            <h1 class="slide-title">Perspectivas Sem Limites <span class="text-gradient">Acima das Nuvens</span></h1>
-            <p class="slide-description">Pilotos certificados de drones FPV e de cinema para tomadas aéreas contínuas, dinâmicas e impressionantes.</p>
-          </div>
-        </div>
-
+        <div class="gallery-strip reveal"><div><span class="kicker">JÁ É NOSSO CLIENTE?</span><h3>Suas fotos, no lugar certo.</h3></div><a class="button outline" href="/fotos">Acessar galeria de fotos <span>↗</span></a></div>
       </div>
     </section>
 
-    <!-- QUICK STATS BAR -->
-    <section class="stats-bar-section">
-      <div class="container stats-grid">
-        <div class="stat-card">
-          <div class="stat-number-wrap">
-            <span class="stat-number" data-target="180">180</span><span class="stat-plus">+</span>
-          </div>
-          <span class="stat-label">Projetos Produzidos</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-card">
-          <div class="stat-number-wrap">
-            <span class="stat-number" data-target="100">100</span><span class="stat-plus">%</span>
-          </div>
-          <span class="stat-label">Qualidade 4K / 8K HDR</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-card">
-          <div class="stat-number-wrap">
-            <span class="stat-number" data-target="50">50</span><span class="stat-plus">+</span>
-          </div>
-          <span class="stat-label">Marcas Atendidas</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat-card">
-          <div class="stat-number-wrap">
-            <span class="stat-number" data-target="12">12</span><span class="stat-plus"> Anos</span>
-          </div>
-          <span class="stat-label">De Excelência no Audiovisual</span>
-        </div>
-      </div>
+    <section class="about shell" id="sobre">
+      <div class="about-art reveal"><img id="dynAboutImage" src="assets/images/hero_concert_stage.png" loading="lazy" alt="Imagem de referência de produção audiovisual"><span class="about-stamp">Z / <b>O OLHAR<br>FAZ A DIFERENÇA.</b></span></div>
+      <div class="about-copy reveal"><div class="kicker" id="dynAboutBadge"><span>03</span> / SOBRE A ZUTERE</div><h2 id="dynAboutTitle">A gente acredita no poder de <em>uma boa história.</em></h2><p id="dynAboutPara1">Somos uma produtora de fotografia e audiovisual de Arcoverde, Pernambuco. Criamos com atenção ao detalhe, desde o primeiro enquadramento até a edição final.</p><p id="dynAboutPara2">Cada projeto começa com uma conversa: entender o que você quer comunicar, encontrar a linguagem certa e fazer as imagens ganharem vida.</p><div class="about-values"><div><b id="dynHighlight1Title">Direção com intenção.</b><p id="dynHighlight1Desc">Uma imagem bonita precisa dizer alguma coisa.</p></div><div><b id="dynHighlight2Title">Cuidado em cada etapa.</b><p id="dynHighlight2Desc">Da captação à entrega, uma experiência pensada para você.</p></div></div></div>
     </section>
 
-    <!-- PORTFOLIO / PROJECTS SECTION -->
-    <section id="portfolio" class="portfolio-section section-padding">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-badge"><i class="fa-solid fa-photo-film"></i> Nosso Portfólio</span>
-          <h2 class="section-title">Trabalhos em <span class="text-gradient">Destaque</span></h2>
-          <p class="section-subtitle">Navegue pelas nossas produções recentes divididas por categorias de atuacão.</p>
-        </div>
+    <section class="process" id="processo"><div class="shell"><div class="section-intro reveal"><div class="kicker" id="dynProcessBadge"><span>04</span> / COMO TRABALHAMOS</div><h2 id="dynProcessTitle">Da ideia ao<br><em>último frame.</em></h2><p id="dynProcessSubtitle">Sem complicar. Uma produção bem conduzida começa com planejamento e termina com o material pronto para você usar.</p></div><div class="process-grid" id="dynProcessGrid"><article><span>01</span><h3>Briefing & direção</h3><p>Entendemos o objetivo, o público e a linguagem do projeto.</p></article><article><span>02</span><h3>Captação</h3><p>Colocamos o planejamento em prática com cuidado visual e técnico.</p></article><article><span>03</span><h3>Pós-produção</h3><p>Edição, cor, som e acabamento de cada detalhe.</p></article><article><span>04</span><h3>Entrega</h3><p>Revisão e entrega nos formatos adequados ao seu projeto.</p></article></div></div></section>
 
-        <!-- Filter Controls -->
-        <div class="filter-bar">
-          <button class="filter-btn active" data-filter="all">Todos os Projetos</button>
-          <button class="filter-btn" data-filter="comercial">Comerciais</button>
-          <button class="filter-btn" data-filter="videoclipe">Videoclipes</button>
-          <button class="filter-btn" data-filter="eventos">Eventos & Shows</button>
-          <button class="filter-btn" data-filter="aereo">Drones & Aéreo</button>
-          <button class="filter-btn" data-filter="corporativo">Corporativo</button>
-        </div>
-
-        <!-- Projects Grid -->
-        <div class="projects-grid" id="projectsGrid">
-
-          <!-- Project 1 -->
-          <article class="project-card" data-category="comercial" data-video="https://assets.mixkit.co/videos/preview/mixkit-car-driving-fast-at-night-42861-large.mp4">
-            <div class="card-thumb">
-              <img src="assets/images/project_commercial_car.png" alt="Comercial HyperSport">
-              <div class="card-overlay">
-                <div class="card-play-btn"><i class="fa-solid fa-play"></i></div>
-              </div>
-              <span class="card-badge">Comercial 4K</span>
-            </div>
-            <div class="card-content">
-              <span class="project-client">Cliente: Titan Motors</span>
-              <h3 class="project-title">Campanha Lanzamento GT Series</h3>
-              <p class="project-desc">Filme publicitário com captura noturna em alta velocidade e color grading anamórfico.</p>
-              <div class="card-footer">
-                <span class="project-tag"><i class="fa-solid fa-film"></i> Cinema Rig & VFX</span>
-                <button class="project-action-btn">Ver Projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article class="project-card" data-category="eventos" data-video="https://assets.mixkit.co/videos/preview/mixkit-party-lights-in-a-disco-club-40545-large.mp4">
-            <div class="card-thumb">
-              <img src="assets/images/hero_concert_stage.png" alt="Festival de Música Electric Beats">
-              <div class="card-overlay">
-                <div class="card-play-btn"><i class="fa-solid fa-play"></i></div>
-              </div>
-              <span class="card-badge">Live Broadcast</span>
-            </div>
-            <div class="card-content">
-              <span class="project-client">Cliente: Electric Sound Fest</span>
-              <h3 class="project-title">Aftermovie Oficial Electric Beats 2025</h3>
-              <p class="project-desc">Cobertura completa em 8 câmeras cinema com som direto masterizado.</p>
-              <div class="card-footer">
-                <span class="project-tag"><i class="fa-solid fa-music"></i> Aftermovie & Multicam</span>
-                <button class="project-action-btn">Ver Projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="project-card" data-category="aereo" data-video="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-city-traffic-at-night-41548-large.mp4">
-            <div class="card-thumb">
-              <img src="assets/images/project_drone_aerial.png" alt="Filmagem Aérea Costeira">
-              <div class="card-overlay">
-                <div class="card-play-btn"><i class="fa-solid fa-play"></i></div>
-              </div>
-              <span class="card-badge">Drone FPV 8K</span>
-            </div>
-            <div class="card-content">
-              <span class="project-client">Cliente: Resort Horizons</span>
-              <h3 class="project-title">Perspectiva Aérea Coastal Horizon</h3>
-              <p class="project-desc">Tomadas acrobáticas e imersivas de drone FPV para divulgação internacional.</p>
-              <div class="card-footer">
-                <span class="project-tag"><i class="fa-solid fa-helicopter"></i> FPV Cinema Drone</span>
-                <button class="project-action-btn">Ver Projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 4 -->
-          <article class="project-card" data-category="videoclipe" data-video="https://assets.mixkit.co/videos/preview/mixkit-singer-performing-on-stage-under-neon-lights-41546-large.mp4">
-            <div class="card-thumb">
-              <img src="assets/images/hero_cinema_camera.png" alt="Videoclipe Musical Neon">
-              <div class="card-overlay">
-                <div class="card-play-btn"><i class="fa-solid fa-play"></i></div>
-              </div>
-              <span class="card-badge">Videoclipe</span>
-            </div>
-            <div class="card-content">
-              <span class="project-client">Artista: Nova Sound</span>
-              <h3 class="project-title">Videoclipe Oficial - "Luzes de Neon"</h3>
-              <p class="project-desc">Direção criativa, iluminação estilizada e efeitos visuais sincronizados com a batida.</p>
-              <div class="card-footer">
-                <span class="project-tag"><i class="fa-solid fa-sliders"></i> Direção de Arte</span>
-                <button class="project-action-btn">Ver Projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 5 -->
-          <article class="project-card" data-category="corporativo" data-video="https://assets.mixkit.co/videos/preview/mixkit-people-working-in-a-modern-office-4320-large.mp4">
-            <div class="card-thumb">
-              <img src="assets/images/hero_cinema_camera.png" alt="Vídeo Institucional Tecnológico">
-              <div class="card-overlay">
-                <div class="card-play-btn"><i class="fa-solid fa-play"></i></div>
-              </div>
-              <span class="card-badge">Institucional</span>
-            </div>
-            <div class="card-content">
-              <span class="project-client">Cliente: Nexus Tech Group</span>
-              <h3 class="project-title">Vídeo Manifest de Inovação Corporate</h3>
-              <p class="project-desc">Apresentação institucional com depoimentos gravados em 4K e computação gráfica.</p>
-              <div class="card-footer">
-                <span class="project-tag"><i class="fa-solid fa-building"></i> Corporate Story</span>
-                <button class="project-action-btn">Ver Projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 6 -->
-          <article class="project-card" data-category="comercial" data-video="https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-craftsman-working-on-wood-41551-large.mp4">
-            <div class="card-thumb">
-              <img src="assets/images/project_drone_aerial.png" alt="Documentário Artesanal">
-              <div class="card-overlay">
-                <div class="card-play-btn"><i class="fa-solid fa-play"></i></div>
-              </div>
-              <span class="card-badge">Doc Series</span>
-            </div>
-            <div class="card-content">
-              <span class="project-client">Cliente: Heritage Craft</span>
-              <h3 class="project-title">Mini Doc - "Mãos que Criam"</h3>
-              <p class="project-desc">Série de vídeos curtos documentais ressaltando a tradição e atenção aos detalhes.</p>
-              <div class="card-footer">
-                <span class="project-tag"><i class="fa-solid fa-book-open"></i> Storytelling</span>
-                <button class="project-action-btn">Ver Projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></button>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-
-
-    <!-- OUR PROCESS SECTION -->
-    <section id="processo" class="process-section section-padding alt-bg">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-badge" id="dynProcessBadge"><i class="fa-solid fa-gears"></i> Como Trabalhamos</span>
-          <h2 class="section-title" id="dynProcessTitle">Nosso <span class="text-gradient">Processo de Produção</span></h2>
-          <p class="section-subtitle" id="dynProcessSubtitle">Do primeiro briefing até a entrega final da sua obra audiovisual, seguimos etapas rigorosas de qualidade.</p>
-        </div>
-
-        <div class="process-steps-grid" id="dynProcessGrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-top: 40px;">
-          <!-- Dynamic Process Steps -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT ZUTERE SECTION -->
-    <section id="sobre" class="about-section section-padding">
-      <div class="container about-grid">
-        <div class="about-image-stack">
-          <img src="assets/images/hero_concert_stage.png" alt="Set de filmagem Zutere" class="about-img-main" id="dynAboutImage">
-          <div class="about-experience-card glass-panel">
-            <span class="exp-number" id="dynAboutExpNum">12+</span>
-            <span class="exp-text" id="dynAboutExpText">Anos Criando Histórias Impactantes</span>
-          </div>
-        </div>
-        <div class="about-text-content">
-          <span class="section-badge" id="dynAboutBadge"><i class="fa-solid fa-crown"></i> Sobre a Zutere</span>
-          <h2 class="section-title" id="dynAboutTitle">Paixão por Movimento, <span class="text-gradient">Obsessão por Qualidade</span></h2>
-          <p class="about-para" id="dynAboutPara1">A <strong>Zutere Audiovisual</strong> nasceu com a missão de elevar o patamar das produções visuais no Brasil.</p>
-          <p class="about-para" id="dynAboutPara2">Atendemos agências de publicidade, grandes marcas, artistas musicais e organizadores de eventos.</p>
-          
-          <div class="about-highlights" id="dynAboutHighlights">
-            <div class="highlight-item">
-              <i class="fa-solid fa-bullseye" id="dynHighlight1Icon"></i>
-              <div>
-                <strong id="dynHighlight1Title">Visão Artística</strong>
-                <p id="dynHighlight1Desc">Cada frame é pensado para valorizar a mensagem da sua marca.</p>
-              </div>
-            </div>
-            <div class="highlight-item">
-              <i class="fa-solid fa-stopwatch" id="dynHighlight2Icon"></i>
-              <div>
-                <strong id="dynHighlight2Title">Pontualidade Rigorosa</strong>
-                <p id="dynHighlight2Desc">Prazos de entrega garantidos e comunicação constante durante todo o projeto.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ESTIMATOR & CONTACT SECTION -->
-    <section id="orcamento" class="contact-section section-padding alt-bg">
-      <div class="container">
-        <div class="section-header center">
-          <span class="section-badge"><i class="fa-solid fa-comments"></i> Atendimento Rápido</span>
-          <h2 class="section-title">Solicite Seu <span class="text-gradient">Orçamento</span></h2>
-          <p class="section-subtitle">Entre em contato diretamente com a nossa equipe via WhatsApp para alinhar detalhes da sua produção.</p>
-        </div>
-
-        <div class="contact-single-box glass-panel text-center">
-          <div class="whatsapp-cta-content">
-            <div class="whatsapp-badge-icon"><i class="fa-brands fa-whatsapp"></i></div>
-            <a href="https://wa.me/5511999999999?text=Ol%C3%A1%20equipe%20Zutere%20Audiovisual!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-large" id="mainWhatsappBtn">
-              <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
-            </a>
-          </div>
-        </div>
-
-        <!-- REDES SOCIAIS (INSTAGRAM, TIKTOK, YOUTUBE) -->
-        <div class="social-networks-section">
-          <div class="section-header center style-compact">
-            <h3 class="sub-section-title">Nossas Redes Sociais</h3>
-            <p class="section-subtitle">Acompanhe nossas produções diárias e conteúdos exclusivos.</p>
-          </div>
-
-          <div class="social-cards-grid">
-            <!-- Instagram -->
-            <a href="https://instagram.com/zutereprodutora" target="_blank" rel="noopener" class="social-card insta">
-              <div class="social-card-icon"><i class="fa-brands fa-instagram"></i></div>
-              <div class="social-card-info">
-                <strong>Instagram</strong>
-                <span>@zutereprodutora</span>
-              </div>
-              <i class="fa-solid fa-arrow-up-right-from-square card-arrow"></i>
-            </a>
-
-            <!-- TikTok -->
-            <a href="https://tiktok.com/@zutereprodutora" target="_blank" rel="noopener" class="social-card tiktok">
-              <div class="social-card-icon"><i class="fa-brands fa-tiktok"></i></div>
-              <div class="social-card-info">
-                <strong>TikTok</strong>
-                <span>@zutereprodutora</span>
-              </div>
-              <i class="fa-solid fa-arrow-up-right-from-square card-arrow"></i>
-            </a>
-
-            <!-- YouTube -->
-            <a href="https://youtube.com/@zutereprodutora" target="_blank" rel="noopener" class="social-card youtube">
-              <div class="social-card-icon"><i class="fa-brands fa-youtube"></i></div>
-              <div class="social-card-info">
-                <strong>YouTube</strong>
-                <span>@zutereprodutora</span>
-              </div>
-              <i class="fa-solid fa-arrow-up-right-from-square card-arrow"></i>
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
+    <section class="contact" id="orcamento"><div class="shell contact-inner reveal"><div><div class="kicker"><span>05</span> / FALE COM A ZUTERE</div><h2>Vamos tirar<br>essa ideia <em>do papel?</em></h2><p id="contactText">Conta pra gente o que você tem em mente. A conversa é o primeiro passo.</p></div><div class="contact-links"><a id="mainWhatsappBtn" class="button primary" href="https://instagram.com/zutereprodutora" target="_blank" rel="noopener">Conversar no Instagram <span>↗</span></a><a class="button outline" id="emailBtn" href="mailto:contato@zutere.com.br">Enviar e-mail <span>↗</span></a><p>Arcoverde · Pernambuco</p></div></div></section>
   </main>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container footer-container">
-      <div class="footer-brand">
-        <a href="#hero" class="brand-logo">
-          <img src="assets/logo.png" alt="Zutere Audiovisual Logo" class="footer-logo">
-        </a>
-        <p class="footer-tagline">Produtora de Vídeo e Soluções Audiovisuais de Alto Impacto.</p>
-      </div>
-
-      <div class="footer-nav">
-        <h4>Navegação</h4>
-        <ul>
-          <li><a href="#hero">Início</a></li>
-          <li><a href="#portfolio">Portfólio</a></li>
-          <li><a href="#sobre">Sobre Nós</a></li>
-          <li><a href="#orcamento">Contato</a></li>
-          <li><a href="admin" target="_blank" style="color:var(--accent-gradient-start); font-weight:600;"><i class="fa-solid fa-lock"></i> Painel Admin</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-services">
-        <h4>Especialidades</h4>
-        <ul>
-          <li>Comerciais Publicitários</li>
-          <li>Videoclipes Musicais</li>
-          <li>Filmagens com Drone FPV</li>
-          <li>Aftermovies de Eventos</li>
-          <li>Vídeos Institucionais</li>
-        </ul>
-      </div>
-
-      <div class="footer-top-btn">
-        <a href="#hero" class="back-to-top" id="backToTop" title="Voltar ao topo">
-          <i class="fa-solid fa-arrow-up"></i>
-        </a>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <div class="container bottom-flex">
-        <p>&copy; 2026 Zutere Audiovisual. Todos os direitos reservados.</p>
-        <p class="designed-by">Desenvolvido com excelência cinematográfica.</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- FULLSCREEN VIDEO PLAYER MODAL -->
-  <div class="video-modal" id="videoModal" aria-hidden="true">
-    <div class="video-modal-backdrop" id="modalBackdrop"></div>
-    <div class="video-modal-container">
-      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Fechar Vídeo">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-
-      <div class="video-player-wrapper">
-        <video id="modalVideoPlayer" controls playsinline>
-          <source src="https://assets.mixkit.co/videos/preview/mixkit-camera-operator-filming-a-scene-in-a-studio-41481-large.mp4" type="video/mp4">
-          Seu navegador não suporta a exibição de vídeos.
-        </video>
-        <div class="modal-video-info">
-          <h3 id="modalVideoTitle">Showreel Oficial Zutere Audiovisual</h3>
-          <span id="modalVideoSubtitle">Produção Cinematográfica 4K/8K HDR</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Custom JavaScript -->
-  <script src="js/main.js"></script>
+  <footer class="footer"><div class="shell footer-grid"><div><img class="footer-logo" src="assets/logo.png" alt="Zutere"><p>Fotografia, filmes e conteúdo<br>com identidade.</p></div><div><strong>Explore</strong><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre</a></div><div><strong>Conecte-se</strong><a class="instagram-link" href="https://instagram.com/zutereprodutora" target="_blank" rel="noopener">Instagram ↗</a><a id="youtubeLink" href="https://youtube.com/@zutereprodutora" target="_blank" rel="noopener">YouTube ↗</a><a id="tiktokLink" href="https://tiktok.com/@zutereprodutora" target="_blank" rel="noopener">TikTok ↗</a></div><div><strong>Acesso</strong><a href="/fotos">Galerias de clientes</a><a href="/admin">Painel de administração</a><a href="#hero">Voltar ao topo ↑</a></div></div><div class="shell footer-bottom"><span>© 2026 Zutere Audiovisual.</span><span>FEITO COM OLHAR, TÉCNICA E INTENÇÃO.</span></div></footer>
+  <dialog id="videoModal" class="video-modal" aria-labelledby="modalVideoTitle"><button type="button" class="modal-close" aria-label="Fechar projeto">×</button><div id="modalMedia"></div><div class="modal-info"><h3 id="modalVideoTitle"></h3><p id="modalVideoSubtitle"></p></div></dialog>
 </body>
 </html>
